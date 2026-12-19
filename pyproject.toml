@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentic-poa-lab"
+version = "0.1.0"
+description = "Mo phong Price of Anarchy cua dau gia first-price agentic market duoi bat dinh phan phoi: duong cong sac p_kappa, chung nhan ba nha cung cap, oracle LP robust va can phan bo"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["agentic_poa_lab"]
